@@ -1,0 +1,583 @@
+@import url('https://fonts.googleapis.com/css2?family=Borel&family=Lora:ital,wght@0,400..700;1,400..700&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Tangerine:wght@400;700&display=swap');
+*{
+    margin : 0;
+    padding : 0;
+}
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+:root {
+    --iris : rgba(77, 90, 229, 1);
+    --lightslate : rgba(142, 143, 153, 1);
+    --cloud : rgba(244, 244, 253, 1);
+    --navyblue : rgba(46, 47, 66, 1);
+    --ocean : rgba(64, 75, 191, 1);
+    --cornflower : rgba(231, 233, 252, 1);
+    --slate : rgba(67, 68, 85, 1);
+    --green : rgba(49, 208, 170, 1);
+    --letterspacing : 0.02em;
+    --fontsize : 16px;
+    --lineheight : 1.5;
+
+}
+.container {
+    width: 1440px;
+    margin : 0 auto;
+}
+p {
+    font-family: Roboto, Raleway, Arial, sans-serif;
+    font-size: var(--fontsize);
+    letter-spacing: var(--letterspacing);
+    line-height: var(--lineheight);
+    font-weight: 400;
+    color : var(--slate);
+}
+h1 {
+    font-family: Roboto, Raleway, Arial, sans-serif;
+    font-size: 56px;
+    line-height: 1.07;
+    letter-spacing: var(--letterspacing);
+}
+h2 {
+    font-family: Roboto, Raleway, Arial, sans-serif;
+    font-size: 36px;
+    letter-spacing: var(--letterspacing);
+    line-height: 1.11;
+    color : var(--navyblue);
+}
+h3 {
+    font-family: Roboto, Raleway, Arial, sans-serif;
+    font-size: 20px;
+    font-weight: 500;
+    letter-spacing: var(--letterspacing);
+    line-height: 1.2;
+    color : var(--navyblue);
+}
+button {
+    cursor: pointer;
+    font-family: Roboto, Raleway, Arial, sans-serif;
+    font-size: var(--fontsize);
+    letter-spacing: 0.04em;
+    line-height: var(--lineheight);
+}
+ul {
+    list-style: none;
+}
+a {
+    text-decoration: none;
+}
+.logo {
+    font-family: Raleway, Arial, sans-serif;
+    font-weight: 700;
+    font-size: 18px;
+    letter-spacing: 0.03rem;
+    line-height: 1.16;
+}
+/*********************** Header *******************/
+header {
+    padding: 24px 156px;
+    display: flex;
+    flex-direction: row;
+    gap : 332px;
+    align-items: center;
+    justify-content: center;
+}
+.logmain {
+    display: flex;
+    gap : 76px; 
+}
+header .logo span {
+    color : var(--navyblue);
+}
+.nav{
+    display: flex;
+    gap : 40px;
+}
+.nav li a{
+    font-family: Roboto, Raleway, Arial, sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 1.5;
+    letter-spacing: var(--letterspacing);
+}
+.nav a {
+    color : var(--navyblue);
+}
+header address {
+    display: flex;
+    gap : 40px;
+}
+address a {
+    font-family: Roboto, Raleway, Arial, sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 1.5;
+    letter-spacing: var(--letterspacing);
+    font-style: normal;
+    color : var(--slate);
+    
+}
+.nav .active {
+    position: relative;
+    color : var(--ocean)
+}
+.nav .active span {
+    position: absolute;
+    content: "";
+    top : 38px;
+    left : 0;
+    border-radius: 2px;
+    height: 4px;
+    width: 100%;
+    background-color: currentColor;
+}
+.nav li:hover a{
+    color : var(--ocean);
+}
+address a:hover{
+    color : var(--ocean);
+}
+/*************************** Main *********************/
+
+/*************************** Part 1 *******************/
+.part:nth-child(1) {
+    background-image: linear-gradient(rgba(46, 47, 66, 0.7), rgba(46, 47, 66, 0.7)), url("../images/office.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 188px 472px;
+    display: flex;
+    flex-direction: column;
+    gap : 48px;
+    align-items: center;
+    color : white;
+    text-align: center;
+}
+.part:nth-child(1) button {
+    background-color: var(--iris);
+    color : white;
+    padding: 16px 32px;
+    font-weight: 500;
+    border : none;
+    cursor: pointer;
+    border-radius: 4px;
+    box-shadow: 0 4px 4px rgba(0, 0, 0, 0.15);
+}
+.part:nth-child(1) button:hover {
+    background-color: var(--ocean);
+}
+/***********************Part 2*************************/
+
+.part:nth-child(2) .list {
+    display: flex;
+    gap : 24px;
+    margin : 120px 156px;
+}
+.ficon {
+    padding: 24px 100px;
+    background-color: var(--cloud);
+    border : 1px solid var(--lightslate);
+    border-radius: 4px;
+}
+.part:nth-child(2) .icon {
+    width: 64px;
+    height: 64px;
+}
+.part:nth-child(2) .list li {
+    width: 264px;
+    display: flex;
+    flex-direction: column;
+    gap : 8px;
+}
+
+/************************** Part 3 *********************/
+
+.part:nth-child(3) {
+    display: flex;
+    flex-direction: column;
+    gap : 72px;
+    padding: 120px 156px;
+    align-items: center;
+    background-color: var(--cloud);
+}
+.part:nth-child(3) .list {
+    display: flex;
+    gap : 24px;
+}
+.part:nth-child(3) .list li {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-shadow: 0 2px 1px rgba(46, 47, 66, 0.08),
+    0 1px 1px rgba(46, 47, 66, 0.16),
+    0 1px 6px rgba(46, 47, 66, 0.08);
+    border-bottom-left-radius: 4px;
+    border-bottom-right-radius: 4px;
+    gap : 8px
+}
+.part:nth-child(3) h3 {
+    margin-top: 24px;
+}
+.part:nth-child(3) .social {
+    display: flex;
+    gap : 24px;
+    padding-bottom: 32px;
+}
+.part:nth-child(3) .social li {
+    background-color: var(--iris);
+    border-radius: 50%;
+    display: flex;
+    width: 40px;
+    height: 40px;
+    align-items: center;
+    justify-content: center;
+}
+.part:nth-child(3) svg {
+    width: 16px;
+    height: 16px;
+}
+.part:nth-child(3) .social li:hover {
+    background-color: var(--ocean);
+}
+
+/********************* Part 4 *********************/
+.part:nth-child(4) {
+    padding: 120px 156px;
+    display: flex;
+    flex-direction: column;
+    gap : 72px;
+    align-items: center;
+}
+.part:nth-child(4) .list {
+    display: flex;
+    flex-wrap: wrap;
+    column-gap: 24px;
+    row-gap: 48px;
+}
+.part:nth-child(4) .list li {
+    width: 360px;
+    flex-basis: calc((100% 2*24px)/3);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding-bottom: 32px;
+}
+.part:nth-child(4) .list li:hover {
+box-shadow: 0 2px 1px rgba(46, 47, 66, 0.08),
+    0 1px 1px rgba(46, 47, 66, 0.16),
+    0 1px 6px rgba(46, 47, 66, 0.08);
+}
+.part:nth-child(4) .list h3,
+.part:nth-child(4) .list p {
+    margin-left: 16px;
+}
+.outter {
+    position: relative;
+    overflow: hidden;
+    margin-bottom: 24px;
+}
+.part:nth-child(4) .list img {
+    display: block;
+    width: 100%;
+    object-fit: cover;
+}
+.inner {
+    font-family: Roboto, Raleway, Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+    font-weight: 400;
+    letter-spacing: var(--letterspacing);
+    padding: 40px 24px;
+    text-align: justify;
+    background-color: var(--iris);
+    color : white;
+    position: absolute;
+    top : 0;
+    left : 0;
+    width: 100%;
+    height: 100%;
+    transform: translateY(100%);
+    transition: transform 250ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+.part:nth-child(4) .list li:hover .inner{
+    transform: translateY(0);
+}
+/*************************footer *******************/
+footer {
+    padding: 100px 156px;
+    background-color: var(--navyblue);
+    display: flex;
+    gap : 80px;
+    color : white;
+}
+.lside {
+    display: flex;
+    gap : 120px;
+}
+.lside1 {
+    display: flex;
+    flex-direction: column;
+    gap : 16px;
+    width: 264px;
+}
+.lside2 {
+    display: flex;
+    flex-direction: column;
+    gap : 16px;
+}
+.lside2 .social {
+    display: flex;
+    flex-direction: row;
+    gap : 16px;
+}
+.lside2 .social li{
+    display: flex;
+    background-color: var(--iris);
+    width: 40px;
+    height: 40px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+}
+.lside2 .social li:hover {
+    background-color: var(--green);
+}
+.lside2 .social svg{
+    width: 24px;
+    height: 24px;
+}
+.rside {
+    display: flex;
+    flex-direction: column;
+    gap : 16px
+}
+.subicon {
+    width: 24px;
+    height: 24px;
+}
+.send {
+    display: flex;
+    gap : 24px;
+}
+.lside2 p {
+    font-weight: 500;
+}
+.subtext p {
+    font-weight: 500;
+}
+.send input[type="email"] {
+    background-color: rgba(0, 0, 0, 0.0);
+    border-radius: 4px;
+    border : 1px solid white;
+    color : white;
+    width: 264px;
+    padding-left: 8px;
+    outline: none;
+}
+.send input[type="email"]:hover,
+ .send input[type="email"]:focus{
+    border-color: var(--green);
+}
+.send input[type="email"]::placeholder{
+    color : white;
+}
+.subbutton {
+    padding: 8px 24px;
+    background-color: var(--iris);
+    display: flex;
+    gap : 16px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 4px;
+    color : white;
+    border : none;
+    font-weight: 500;
+}
+.subbutton:hover {
+    background-color: var(--green);
+}
+.logo {
+    color: var(--iris)
+}
+footer .logo span {
+    color : white;
+}
+footer p {
+    color : white;
+}
+/********************Modal***************/
+.modal {
+    display: none;
+    background-color: rgba(0, 0, 0, 0.5);
+    width: 100%;
+    height: 100dvh;
+    position: fixed;
+    top:0;
+    left: 0;
+}
+.form {
+    width: 408px;
+    position: absolute;
+    top : 80px;
+    left : 50%;
+    transform: translateX(-50%);
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    padding: 24px;
+    border-radius: 4px;
+}
+.is-open {
+    display: block;
+}
+.exit-icon {
+    width: 24px;
+    height: 24px;
+    background-color: rgba(231, 233, 252, 1);
+    border-radius: 50%;
+    align-self: flex-end;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+}
+.exit-icon svg {
+    width: 8px;
+    height: 8px;
+}
+.fieldset {
+    display: flex;
+    flex-direction: column;
+    gap : 8px;
+    border: none;
+}
+.form-label {
+    display: flex;
+    flex-direction: column;
+    gap : 4px;
+    font-family: Roboto, Arial, sans-serif;
+    color : rgba(142, 143, 153, 1);
+    font-size: 12px;
+    line-height: 1.16;
+    letter-spacing: 0.04rem;
+    font-weight: 400;
+}
+.icon-hug {
+    width: 18px;
+    height: 24px;
+    margin: 8px 0 8px 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.row {
+    display: flex;
+    width: 100%;
+    gap : 4px;
+    border: 1px solid rgba(46, 47, 66, 0.4);
+    border-radius: 4px;
+}
+.form-input {
+    width: 100%;
+    outline: none;
+    border: none;
+}
+.icon-hug svg {
+    width: inherit;
+    height: inherit;
+}
+.textarea {
+    height: 120px;
+    resize: none;
+    border-radius: 4px;
+    padding-top: 8px;
+    padding-left: 16px;
+}
+.form-header {
+    padding-top: 24px;
+    padding-bottom: 16px;
+    text-align: center;
+    font-family: Roboto, Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+    letter-spacing: 0.02rem;
+    font-weight: 500;
+    color : rgba(46, 47, 66, 1);
+
+}
+.row:focus-within{
+    border-color: rgba(77, 90, 229, 1);
+}
+.check-box {
+    display: flex;
+    cursor: pointer;
+    gap : 8px;
+    align-items: center;
+    margin-top: 16px;
+    margin-bottom: 24px;
+    font-family: Roboto, Arial, sans-serif;
+    font-size: 12px;
+    line-height: 1.16;
+    letter-spacing: 0.04rem;
+    font-weight: 400;
+    color : rgba(117, 117, 117, 1);
+}
+.check-box a {
+    text-decoration: underline;
+    color : rgba(77, 90, 229, 1);
+}
+.check-box input {
+    display: none;
+}
+.custom-checkbox {
+    width: 16px;
+    height: 16px;
+    border: 1px solid rgba(46, 47, 66, 0.4);
+    border-radius: 2px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.check-icon {
+    width: 10px;
+    height: 10px;
+    display: none;
+    margin : 4px auto;
+}
+.form-send {
+    width: 169px;
+    margin: 0 auto;
+    padding: 16px 32px;
+    font-family: Roboto, Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+    letter-spacing: 0.04rem;
+    font-weight: 500;
+    border-radius: 4px;
+    border: none;
+    background-color: rgba(77, 90, 229, 1);
+    color : white;
+}
+.check-box input:checked + .custom-checkbox {
+    background-color: rgba(64, 75, 191, 1);
+}
+.check-box input:checked + .custom-checkbox .check-icon {
+    display: block;
+}
+.form-send:hover {
+    background-color: rgba(64, 75, 191, 1);
+}
+.exit-icon:hover {
+    background-color: rgba(64, 75, 191, 1);
+    fill : white;
+}
+.form-input::placeholder {
+    font-family: Roboto, Arial, sans-serif;
+    font-size: 12px;
+    line-height: 1.16;
+    letter-spacing: 0.04rem;
+    font-weight: 400;
+    color : rgba(46, 47, 66, 0.4);
+}
