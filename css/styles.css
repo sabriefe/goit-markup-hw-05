@@ -487,6 +487,7 @@ footer p {
 .icon-hug svg {
     width: inherit;
     height: inherit;
+    fill : var(--navyblue);
 }
 .textarea {
     height: 120px;
@@ -509,6 +510,9 @@ footer p {
 }
 .row:focus-within{
     border-color: rgba(77, 90, 229, 1);
+}
+.row:focus-within .icon-hug svg {
+    fill : var(--iris);
 }
 .check-box {
     display: flex;
